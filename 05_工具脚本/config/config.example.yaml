@@ -1,0 +1,16 @@
+# 证券研究工具配置示例
+# 复制为 config.yaml 并填入真实值
+
+tushare:
+  token: "your_tushare_token_here"
+
+akshare:
+  # AKShare 无需 token
+
+data_path:
+  financials: "../01_个股研究"
+  industry: "../02_行业研究/_数据"
+
+output:
+  default_currency: "CNY"
+  date_format: "%Y-%m-%d"

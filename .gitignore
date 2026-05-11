@@ -1,0 +1,9 @@
+.gitignore
+__pycache__/
+*.pyc
+.env
+*.xlsx
+*.db
+.DS_Store
+.vscode/
+05_工具脚本/config/config.yaml

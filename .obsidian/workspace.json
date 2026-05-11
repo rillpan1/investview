@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "fc26c2be67203347",
+    "type": "split",
+    "children": [
+      {
+        "id": "25988aeeee808c0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "593111145e48f9c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_策略研究/企业全景财务与价值深度分析标准手册.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "企业全景财务与价值深度分析标准手册"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "14338ca22bd6daeb",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e7bc14a62b0628e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b42c5e7e41075d4a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "7d30dee172af1182",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c6a5f45a70f44a62",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f5a76aa35e1e09c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6e647be05482daa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a4925161037acac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01_个股研究/600519_贵州茅台/03_财务模型/财务框架深度分析.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "财务框架深度分析 的反向链接列表"
+            }
+          },
+          {
+            "id": "b89caa7d50fd286b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01_个股研究/600519_贵州茅台/03_财务模型/财务框架深度分析.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "财务框架深度分析 的出链列表"
+            }
+          },
+          {
+            "id": "14fe49ab3adc3aab",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "060f090d97714ea7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "0c831dbf07c163d1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01_个股研究/600519_贵州茅台/03_财务模型/财务框架深度分析.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "财务框架深度分析 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "593111145e48f9c8",
+  "lastOpenFiles": [
+    "03_策略研究/郭永清财报分析与股票估值实战体系.md",
+    "03_策略研究/00_个股研究策略.md",
+    "01_个股研究/600519_贵州茅台/03_财务模型/财务框架深度分析.md",
+    "03_策略研究/企业全景财务与价值深度分析标准手册.md",
+    "01_个股研究/600519_贵州茅台/02_六步法深度分析.md",
+    "01_个股研究/600519_贵州茅台/07_复盘.md",
+    "01_个股研究/600519_贵州茅台/06_买卖逻辑.md",
+    "03_策略研究/00b_财务分析与估值框架.md",
+    "04_知识库/02_估值方法/README.md",
+    "04_知识库/01_财务分析/README.md",
+    "03_策略研究/README.md.tmp.50704.1778210122250",
+    "03_策略研究/00b_财务分析与估值框架.md.tmp.50704.1778210103896",
+    "03_策略研究/00a_个股价值分析六步法.md",
+    "03_策略研究/01_投资哲学/核心原则.md",
+    "01_个股研究/600519_贵州茅台/README.md",
+    "01_个股研究/600519_贵州茅台/03_财务模型/核心假设.md"
+  ]
+}
